@@ -1,5 +1,5 @@
 {
-    "last_updated": "2026-11-29 00:17:01 UTC",
+    "last_updated": "2026-11-29 08:26:19 UTC",
     "slate": [
         {
             "id": "401910054",
@@ -20,7 +20,7 @@
                 "l5_diff": 0.3,
                 "l5_win_rate": "50%"
             },
-            "consensus_spread": "CLE -1.5",
+            "consensus_spread": "MIA -1.5",
             "implied_total": "239.5",
             "model_edge": "Active Edge Scan",
             "home_starters": [
@@ -142,7 +142,7 @@
                 "l5_win_rate": "50%"
             },
             "consensus_spread": "LAL -3.5",
-            "implied_total": "229.5",
+            "implied_total": "228.5",
             "model_edge": "Active Edge Scan",
             "home_starters": [
                 {
@@ -262,8 +262,8 @@
                 "l5_diff": 13.2,
                 "l5_win_rate": "50%"
             },
-            "consensus_spread": "SA -5.5",
-            "implied_total": "211.5",
+            "consensus_spread": "SA -4.5",
+            "implied_total": "214.5",
             "model_edge": "Active Edge Scan",
             "home_starters": [
                 {
@@ -383,8 +383,8 @@
                 "l5_diff": -1.5,
                 "l5_win_rate": "50%"
             },
-            "consensus_spread": "Spread TBD",
-            "implied_total": "N/A",
+            "consensus_spread": "PHX -4.5",
+            "implied_total": "223.5",
             "model_edge": "Active Edge Scan",
             "home_starters": [
                 {
@@ -491,7 +491,7 @@
             "home": "Detroit Pistons",
             "away": "Orlando Magic",
             "home_record": "12-6",
-            "away_record": "7-10",
+            "away_record": "8-10",
             "home_metrics": {
                 "l5_ppg": 108.5,
                 "l5_opp_ppg": 110.0,
@@ -504,8 +504,8 @@
                 "l5_diff": -1.5,
                 "l5_win_rate": "50%"
             },
-            "consensus_spread": "Spread TBD",
-            "implied_total": "N/A",
+            "consensus_spread": "DET -4.5",
+            "implied_total": "208.5",
             "model_edge": "Active Edge Scan",
             "home_starters": [
                 {
@@ -625,8 +625,8 @@
                 "l5_diff": -1.5,
                 "l5_win_rate": "50%"
             },
-            "consensus_spread": "NY -7.5",
-            "implied_total": "218.5",
+            "consensus_spread": "NY -5.5",
+            "implied_total": "217.5",
             "model_edge": "Active Edge Scan",
             "home_starters": [
                 {
@@ -747,7 +747,7 @@
                 "l5_win_rate": "50%"
             },
             "consensus_spread": "DEN -3.5",
-            "implied_total": "222.5",
+            "implied_total": "223.5",
             "model_edge": "Active Edge Scan",
             "home_starters": [
                 {
@@ -867,8 +867,8 @@
                 "l5_diff": -1.5,
                 "l5_win_rate": "50%"
             },
-            "consensus_spread": "Spread TBD",
-            "implied_total": "N/A",
+            "consensus_spread": "POR -10.5",
+            "implied_total": "229.5",
             "model_edge": "Active Edge Scan",
             "home_starters": [
                 {
@@ -988,8 +988,8 @@
                 "l5_diff": -1.5,
                 "l5_win_rate": "50%"
             },
-            "consensus_spread": "Spread TBD",
-            "implied_total": "N/A",
+            "consensus_spread": "GS -2.5",
+            "implied_total": "216.5",
             "model_edge": "Active Edge Scan",
             "home_starters": [
                 {
@@ -1109,8 +1109,8 @@
                 "l5_diff": -1.5,
                 "l5_win_rate": "50%"
             },
-            "consensus_spread": "Spread TBD",
-            "implied_total": "N/A",
+            "consensus_spread": "MIN -7.5",
+            "implied_total": "220.5",
             "model_edge": "Active Edge Scan",
             "home_starters": [
                 {
