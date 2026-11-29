@@ -1,13 +1,13 @@
 {
-    "last_updated": "2026-11-29 17:30:38 UTC",
+    "last_updated": "2026-11-29 23:50:02 UTC",
     "slate": [
         {
             "id": "401910054",
-            "time": "Sun, November 29th at 3:30 PM EST",
+            "time": "Final",
             "home": "Cleveland Cavaliers",
             "away": "Miami Heat",
-            "home_record": "9-10",
-            "away_record": "11-7",
+            "home_record": "9-11",
+            "away_record": "12-7",
             "home_metrics": {
                 "l5_ppg": 108.5,
                 "l5_opp_ppg": 110.0,
@@ -20,8 +20,8 @@
                 "l5_diff": 0.3,
                 "l5_win_rate": "50%"
             },
-            "consensus_spread": "CLE -1.5",
-            "implied_total": "241.5",
+            "consensus_spread": "Spread TBD",
+            "implied_total": "N/A",
             "model_edge": "Active Edge Scan",
             "home_starters": [
                 {
@@ -124,11 +124,11 @@
         },
         {
             "id": "401910051",
-            "time": "Sun, November 29th at 4:00 PM EST",
+            "time": "Final",
             "home": "Memphis Grizzlies",
             "away": "Los Angeles Lakers",
-            "home_record": "15-5",
-            "away_record": "15-4",
+            "home_record": "15-6",
+            "away_record": "16-4",
             "home_metrics": {
                 "l5_ppg": 108.5,
                 "l5_opp_ppg": 110.0,
@@ -141,8 +141,8 @@
                 "l5_diff": -1.5,
                 "l5_win_rate": "50%"
             },
-            "consensus_spread": "LAL -4.5",
-            "implied_total": "230.5",
+            "consensus_spread": "Spread TBD",
+            "implied_total": "N/A",
             "model_edge": "Active Edge Scan",
             "home_starters": [
                 {
@@ -245,11 +245,11 @@
         },
         {
             "id": "401910052",
-            "time": "Sun, November 29th at 4:00 PM EST",
+            "time": "Final",
             "home": "San Antonio Spurs",
             "away": "Boston Celtics",
-            "home_record": "16-4",
-            "away_record": "12-7",
+            "home_record": "17-4",
+            "away_record": "12-8",
             "home_metrics": {
                 "l5_ppg": 108.5,
                 "l5_opp_ppg": 110.0,
@@ -262,8 +262,8 @@
                 "l5_diff": 13.2,
                 "l5_win_rate": "50%"
             },
-            "consensus_spread": "SA -4.5",
-            "implied_total": "214.5",
+            "consensus_spread": "Spread TBD",
+            "implied_total": "N/A",
             "model_edge": "Active Edge Scan",
             "home_starters": [
                 {
@@ -366,7 +366,7 @@
         },
         {
             "id": "401910053",
-            "time": "Sun, November 29th at 5:00 PM EST",
+            "time": "11:09 - 4th Quarter",
             "home": "Utah Jazz",
             "away": "Phoenix Suns",
             "home_record": "3-17",
@@ -383,8 +383,8 @@
                 "l5_diff": -1.5,
                 "l5_win_rate": "50%"
             },
-            "consensus_spread": "PHX -4.5",
-            "implied_total": "221.5",
+            "consensus_spread": "Spread TBD",
+            "implied_total": "N/A",
             "model_edge": "Active Edge Scan",
             "home_starters": [
                 {
@@ -487,7 +487,7 @@
         },
         {
             "id": "401910055",
-            "time": "Sun, November 29th at 6:00 PM EST",
+            "time": "7:08 - 2nd Quarter",
             "home": "Detroit Pistons",
             "away": "Orlando Magic",
             "home_record": "12-6",
@@ -504,8 +504,8 @@
                 "l5_diff": -1.5,
                 "l5_win_rate": "50%"
             },
-            "consensus_spread": "DET -4.5",
-            "implied_total": "204.5",
+            "consensus_spread": "Spread TBD",
+            "implied_total": "N/A",
             "model_edge": "Active Edge Scan",
             "home_starters": [
                 {
@@ -608,7 +608,7 @@
         },
         {
             "id": "401910056",
-            "time": "Sun, November 29th at 6:00 PM EST",
+            "time": "6:02 - 2nd Quarter",
             "home": "New York Knicks",
             "away": "Atlanta Hawks",
             "home_record": "12-7",
@@ -625,8 +625,8 @@
                 "l5_diff": -1.5,
                 "l5_win_rate": "50%"
             },
-            "consensus_spread": "NY -5.5",
-            "implied_total": "217.5",
+            "consensus_spread": "Spread TBD",
+            "implied_total": "N/A",
             "model_edge": "Active Edge Scan",
             "home_starters": [
                 {
@@ -729,7 +729,7 @@
         },
         {
             "id": "401910057",
-            "time": "Sun, November 29th at 6:00 PM EST",
+            "time": "7:46 - 2nd Quarter",
             "home": "Toronto Raptors",
             "away": "Denver Nuggets",
             "home_record": "7-11",
@@ -746,8 +746,8 @@
                 "l5_diff": -1.5,
                 "l5_win_rate": "50%"
             },
-            "consensus_spread": "DEN -2.5",
-            "implied_total": "223.5",
+            "consensus_spread": "Spread TBD",
+            "implied_total": "N/A",
             "model_edge": "Active Edge Scan",
             "home_starters": [
                 {
@@ -850,7 +850,7 @@
         },
         {
             "id": "401910058",
-            "time": "Sun, November 29th at 6:00 PM EST",
+            "time": "8:01 - 2nd Quarter",
             "home": "Portland Trail Blazers",
             "away": "New Orleans Pelicans",
             "home_record": "13-6",
@@ -867,8 +867,8 @@
                 "l5_diff": -1.5,
                 "l5_win_rate": "50%"
             },
-            "consensus_spread": "POR -10.5",
-            "implied_total": "228.5",
+            "consensus_spread": "Spread TBD",
+            "implied_total": "N/A",
             "model_edge": "Active Edge Scan",
             "home_starters": [
                 {
@@ -988,7 +988,7 @@
                 "l5_diff": -1.5,
                 "l5_win_rate": "50%"
             },
-            "consensus_spread": "GS -3.5",
+            "consensus_spread": "GS -2.5",
             "implied_total": "215.5",
             "model_edge": "Active Edge Scan",
             "home_starters": [
