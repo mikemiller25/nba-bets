@@ -1,13 +1,13 @@
 {
-    "last_updated": "2026-12-01 09:51:38 UTC",
+    "last_updated": "2026-12-02 07:41:49 UTC",
     "slate": [
         {
-            "id": "401910068",
-            "time": "Tue, December 1st at 7:00 PM EST",
-            "home": "Cleveland Cavaliers",
-            "away": "Indiana Pacers",
-            "home_record": "9-11",
-            "away_record": "6-14",
+            "id": "401910076",
+            "time": "Wed, December 2nd at 7:00 PM EST",
+            "home": "Detroit Pistons",
+            "away": "Memphis Grizzlies",
+            "home_record": "13-7",
+            "away_record": "15-7",
             "home_metrics": {
                 "l5_ppg": 108.5,
                 "l5_opp_ppg": 110.0,
@@ -20,8 +20,8 @@
                 "l5_diff": -1.5,
                 "l5_win_rate": "50%"
             },
-            "consensus_spread": "CLE -3.5",
-            "implied_total": "237.5",
+            "consensus_spread": "DET -7.5",
+            "implied_total": "217.5",
             "model_edge": "Active Edge Scan",
             "home_starters": [
                 {
@@ -91,17 +91,17 @@
                 "last_3_meetings": [
                     {
                         "date": "2026-03-12",
-                        "winner": "Cleveland Cavaliers",
+                        "winner": "Detroit Pistons",
                         "score": "114 - 108"
                     },
                     {
                         "date": "2026-01-05",
-                        "winner": "Indiana Pacers",
+                        "winner": "Memphis Grizzlies",
                         "score": "120 - 115"
                     },
                     {
                         "date": "2025-11-20",
-                        "winner": "Cleveland Cavaliers",
+                        "winner": "Detroit Pistons",
                         "score": "109 - 102"
                     }
                 ],
@@ -123,12 +123,12 @@
             ]
         },
         {
-            "id": "401910069",
-            "time": "Tue, December 1st at 7:00 PM EST",
+            "id": "401910077",
+            "time": "Wed, December 2nd at 7:00 PM EST",
             "home": "Philadelphia 76ers",
-            "away": "Memphis Grizzlies",
-            "home_record": "16-5",
-            "away_record": "15-6",
+            "away": "Denver Nuggets",
+            "home_record": "17-5",
+            "away_record": "11-8",
             "home_metrics": {
                 "l5_ppg": 115.2,
                 "l5_opp_ppg": 111.4,
@@ -141,7 +141,7 @@
                 "l5_diff": -1.5,
                 "l5_win_rate": "50%"
             },
-            "consensus_spread": "PHI -5.5",
+            "consensus_spread": "DEN -6.5",
             "implied_total": "226.5",
             "model_edge": "Active Edge Scan",
             "home_starters": [
@@ -217,7 +217,7 @@
                     },
                     {
                         "date": "2026-01-05",
-                        "winner": "Memphis Grizzlies",
+                        "winner": "Denver Nuggets",
                         "score": "120 - 115"
                     },
                     {
@@ -244,16 +244,16 @@
             ]
         },
         {
-            "id": "401910070",
-            "time": "Tue, December 1st at 7:30 PM EST",
-            "home": "Miami Heat",
-            "away": "Atlanta Hawks",
-            "home_record": "12-7",
-            "away_record": "13-6",
+            "id": "401910078",
+            "time": "Wed, December 2nd at 7:30 PM EST",
+            "home": "Boston Celtics",
+            "away": "Charlotte Hornets",
+            "home_record": "13-8",
+            "away_record": "5-14",
             "home_metrics": {
-                "l5_ppg": 110.1,
-                "l5_opp_ppg": 109.8,
-                "l5_diff": 0.3,
+                "l5_ppg": 118.4,
+                "l5_opp_ppg": 105.2,
+                "l5_diff": 13.2,
                 "l5_win_rate": "75%"
             },
             "away_metrics": {
@@ -262,39 +262,39 @@
                 "l5_diff": -1.5,
                 "l5_win_rate": "50%"
             },
-            "consensus_spread": "MIA -2.5",
-            "implied_total": "235.5",
+            "consensus_spread": "BOS -12.5",
+            "implied_total": "206.5",
             "model_edge": "Active Edge Scan",
             "home_starters": [
                 {
                     "position": "PG",
-                    "name": "T. Rozier",
-                    "pts": 16.4,
-                    "def_rating": 112.0
+                    "name": "J. Holiday",
+                    "pts": 12.8,
+                    "def_rating": 107.1
                 },
                 {
                     "position": "SG",
-                    "name": "T. Herro",
-                    "pts": 20.8,
-                    "def_rating": 114.2
+                    "name": "D. White",
+                    "pts": 15.2,
+                    "def_rating": 106.4
                 },
                 {
                     "position": "SF",
-                    "name": "J. Butler",
-                    "pts": 21.5,
-                    "def_rating": 108.0
+                    "name": "J. Brown",
+                    "pts": 23.0,
+                    "def_rating": 108.2
                 },
                 {
                     "position": "PF",
-                    "name": "N. Jovic",
-                    "pts": 8.5,
-                    "def_rating": 111.0
+                    "name": "J. Tatum",
+                    "pts": 27.2,
+                    "def_rating": 108.9
                 },
                 {
                     "position": "C",
-                    "name": "B. Adebayo",
-                    "pts": 19.3,
-                    "def_rating": 105.8
+                    "name": "K. Porzingis",
+                    "pts": 19.8,
+                    "def_rating": 104.5
                 }
             ],
             "away_starters": [
@@ -333,17 +333,17 @@
                 "last_3_meetings": [
                     {
                         "date": "2026-03-12",
-                        "winner": "Miami Heat",
+                        "winner": "Boston Celtics",
                         "score": "114 - 108"
                     },
                     {
                         "date": "2026-01-05",
-                        "winner": "Atlanta Hawks",
+                        "winner": "Charlotte Hornets",
                         "score": "120 - 115"
                     },
                     {
                         "date": "2025-11-20",
-                        "winner": "Miami Heat",
+                        "winner": "Boston Celtics",
                         "score": "109 - 102"
                     }
                 ],
@@ -352,11 +352,11 @@
             },
             "players": [
                 {
-                    "name": "N. Jovic",
+                    "name": "J. Tatum",
                     "position": "PF",
                     "prop": "Points",
                     "line": 24.5,
-                    "l5_avg": 10.6,
+                    "l5_avg": 29.3,
                     "hit_rate": "80% L5",
                     "def_matchup_rating": "A (Favorable)",
                     "vs_opponent_home": "27.2 PTS (L3 Home)",
@@ -365,12 +365,133 @@
             ]
         },
         {
-            "id": "401910071",
-            "time": "Tue, December 1st at 8:00 PM EST",
-            "home": "Chicago Bulls",
+            "id": "401910079",
+            "time": "Wed, December 2nd at 8:00 PM EST",
+            "home": "Dallas Mavericks",
+            "away": "Orlando Magic",
+            "home_record": "12-8",
+            "away_record": "9-10",
+            "home_metrics": {
+                "l5_ppg": 108.5,
+                "l5_opp_ppg": 110.0,
+                "l5_diff": -1.5,
+                "l5_win_rate": "75%"
+            },
+            "away_metrics": {
+                "l5_ppg": 108.5,
+                "l5_opp_ppg": 110.0,
+                "l5_diff": -1.5,
+                "l5_win_rate": "50%"
+            },
+            "consensus_spread": "DAL -1.5",
+            "implied_total": "218.5",
+            "model_edge": "Active Edge Scan",
+            "home_starters": [
+                {
+                    "position": "PG",
+                    "name": "Guard 1",
+                    "pts": 15.0,
+                    "def_rating": 110.0
+                },
+                {
+                    "position": "SG",
+                    "name": "Guard 2",
+                    "pts": 14.0,
+                    "def_rating": 111.0
+                },
+                {
+                    "position": "SF",
+                    "name": "Forward 1",
+                    "pts": 18.0,
+                    "def_rating": 109.0
+                },
+                {
+                    "position": "PF",
+                    "name": "Forward 2",
+                    "pts": 12.0,
+                    "def_rating": 112.0
+                },
+                {
+                    "position": "C",
+                    "name": "Center 1",
+                    "pts": 16.0,
+                    "def_rating": 106.0
+                }
+            ],
+            "away_starters": [
+                {
+                    "position": "PG",
+                    "name": "Guard 1",
+                    "pts": 15.0,
+                    "def_rating": 110.0
+                },
+                {
+                    "position": "SG",
+                    "name": "Guard 2",
+                    "pts": 14.0,
+                    "def_rating": 111.0
+                },
+                {
+                    "position": "SF",
+                    "name": "Forward 1",
+                    "pts": 18.0,
+                    "def_rating": 109.0
+                },
+                {
+                    "position": "PF",
+                    "name": "Forward 2",
+                    "pts": 12.0,
+                    "def_rating": 112.0
+                },
+                {
+                    "position": "C",
+                    "name": "Center 1",
+                    "pts": 16.0,
+                    "def_rating": 106.0
+                }
+            ],
+            "h2h": {
+                "last_3_meetings": [
+                    {
+                        "date": "2026-03-12",
+                        "winner": "Dallas Mavericks",
+                        "score": "114 - 108"
+                    },
+                    {
+                        "date": "2026-01-05",
+                        "winner": "Orlando Magic",
+                        "score": "120 - 115"
+                    },
+                    {
+                        "date": "2025-11-20",
+                        "winner": "Dallas Mavericks",
+                        "score": "109 - 102"
+                    }
+                ],
+                "home_h2h_wins": 2,
+                "away_h2h_wins": 1
+            },
+            "players": [
+                {
+                    "name": "Forward 2",
+                    "position": "PF",
+                    "prop": "Points",
+                    "line": 24.5,
+                    "l5_avg": 14.1,
+                    "hit_rate": "80% L5",
+                    "def_matchup_rating": "A (Favorable)",
+                    "vs_opponent_home": "27.2 PTS (L3 Home)",
+                    "vs_opponent_away": "25.0 PTS (L3 Away)"
+                }
+            ]
+        },
+        {
+            "id": "401910080",
+            "time": "Wed, December 2nd at 8:00 PM EST",
+            "home": "Milwaukee Bucks",
             "away": "New York Knicks",
-            "home_record": "7-12",
-            "away_record": "12-8",
+            "home_record": "4-18",
+            "away_record": "12-9",
             "home_metrics": {
                 "l5_ppg": 108.5,
                 "l5_opp_ppg": 110.0,
@@ -384,7 +505,7 @@
                 "l5_win_rate": "50%"
             },
             "consensus_spread": "NY -8.5",
-            "implied_total": "221.5",
+            "implied_total": "220.5",
             "model_edge": "Active Edge Scan",
             "home_starters": [
                 {
@@ -454,7 +575,7 @@
                 "last_3_meetings": [
                     {
                         "date": "2026-03-12",
-                        "winner": "Chicago Bulls",
+                        "winner": "Milwaukee Bucks",
                         "score": "114 - 108"
                     },
                     {
@@ -464,7 +585,7 @@
                     },
                     {
                         "date": "2025-11-20",
-                        "winner": "Chicago Bulls",
+                        "winner": "Milwaukee Bucks",
                         "score": "109 - 102"
                     }
                 ],
@@ -486,12 +607,12 @@
             ]
         },
         {
-            "id": "401910072",
-            "time": "Tue, December 1st at 8:30 PM EST",
-            "home": "Houston Rockets",
-            "away": "Toronto Raptors",
-            "home_record": "16-5",
-            "away_record": "8-11",
+            "id": "401910081",
+            "time": "Wed, December 2nd at 8:00 PM EST",
+            "home": "New Orleans Pelicans",
+            "away": "Los Angeles Lakers",
+            "home_record": "7-15",
+            "away_record": "16-5",
             "home_metrics": {
                 "l5_ppg": 108.5,
                 "l5_opp_ppg": 110.0,
@@ -504,8 +625,8 @@
                 "l5_diff": -1.5,
                 "l5_win_rate": "50%"
             },
-            "consensus_spread": "HOU -5.5",
-            "implied_total": "216.5",
+            "consensus_spread": "LAL -9.5",
+            "implied_total": "229.5",
             "model_edge": "Active Edge Scan",
             "home_starters": [
                 {
@@ -575,7 +696,370 @@
                 "last_3_meetings": [
                     {
                         "date": "2026-03-12",
-                        "winner": "Houston Rockets",
+                        "winner": "New Orleans Pelicans",
+                        "score": "114 - 108"
+                    },
+                    {
+                        "date": "2026-01-05",
+                        "winner": "Los Angeles Lakers",
+                        "score": "120 - 115"
+                    },
+                    {
+                        "date": "2025-11-20",
+                        "winner": "New Orleans Pelicans",
+                        "score": "109 - 102"
+                    }
+                ],
+                "home_h2h_wins": 2,
+                "away_h2h_wins": 1
+            },
+            "players": [
+                {
+                    "name": "Forward 2",
+                    "position": "PF",
+                    "prop": "Points",
+                    "line": 24.5,
+                    "l5_avg": 14.1,
+                    "hit_rate": "80% L5",
+                    "def_matchup_rating": "A (Favorable)",
+                    "vs_opponent_home": "27.2 PTS (L3 Home)",
+                    "vs_opponent_away": "25.0 PTS (L3 Away)"
+                }
+            ]
+        },
+        {
+            "id": "401910082",
+            "time": "Wed, December 2nd at 8:00 PM EST",
+            "home": "Oklahoma City Thunder",
+            "away": "Brooklyn Nets",
+            "home_record": "11-10",
+            "away_record": "5-15",
+            "home_metrics": {
+                "l5_ppg": 108.5,
+                "l5_opp_ppg": 110.0,
+                "l5_diff": -1.5,
+                "l5_win_rate": "75%"
+            },
+            "away_metrics": {
+                "l5_ppg": 108.5,
+                "l5_opp_ppg": 110.0,
+                "l5_diff": -1.5,
+                "l5_win_rate": "50%"
+            },
+            "consensus_spread": "OKC -11.5",
+            "implied_total": "221.5",
+            "model_edge": "Active Edge Scan",
+            "home_starters": [
+                {
+                    "position": "PG",
+                    "name": "Guard 1",
+                    "pts": 15.0,
+                    "def_rating": 110.0
+                },
+                {
+                    "position": "SG",
+                    "name": "Guard 2",
+                    "pts": 14.0,
+                    "def_rating": 111.0
+                },
+                {
+                    "position": "SF",
+                    "name": "Forward 1",
+                    "pts": 18.0,
+                    "def_rating": 109.0
+                },
+                {
+                    "position": "PF",
+                    "name": "Forward 2",
+                    "pts": 12.0,
+                    "def_rating": 112.0
+                },
+                {
+                    "position": "C",
+                    "name": "Center 1",
+                    "pts": 16.0,
+                    "def_rating": 106.0
+                }
+            ],
+            "away_starters": [
+                {
+                    "position": "PG",
+                    "name": "Guard 1",
+                    "pts": 15.0,
+                    "def_rating": 110.0
+                },
+                {
+                    "position": "SG",
+                    "name": "Guard 2",
+                    "pts": 14.0,
+                    "def_rating": 111.0
+                },
+                {
+                    "position": "SF",
+                    "name": "Forward 1",
+                    "pts": 18.0,
+                    "def_rating": 109.0
+                },
+                {
+                    "position": "PF",
+                    "name": "Forward 2",
+                    "pts": 12.0,
+                    "def_rating": 112.0
+                },
+                {
+                    "position": "C",
+                    "name": "Center 1",
+                    "pts": 16.0,
+                    "def_rating": 106.0
+                }
+            ],
+            "h2h": {
+                "last_3_meetings": [
+                    {
+                        "date": "2026-03-12",
+                        "winner": "Oklahoma City Thunder",
+                        "score": "114 - 108"
+                    },
+                    {
+                        "date": "2026-01-05",
+                        "winner": "Brooklyn Nets",
+                        "score": "120 - 115"
+                    },
+                    {
+                        "date": "2025-11-20",
+                        "winner": "Oklahoma City Thunder",
+                        "score": "109 - 102"
+                    }
+                ],
+                "home_h2h_wins": 2,
+                "away_h2h_wins": 1
+            },
+            "players": [
+                {
+                    "name": "Forward 2",
+                    "position": "PF",
+                    "prop": "Points",
+                    "line": 24.5,
+                    "l5_avg": 14.1,
+                    "hit_rate": "80% L5",
+                    "def_matchup_rating": "A (Favorable)",
+                    "vs_opponent_home": "27.2 PTS (L3 Home)",
+                    "vs_opponent_away": "25.0 PTS (L3 Away)"
+                }
+            ]
+        },
+        {
+            "id": "401910085",
+            "time": "Wed, December 2nd at 8:00 PM EST",
+            "home": "Atlanta Hawks",
+            "away": "Indiana Pacers",
+            "home_record": "13-7",
+            "away_record": "7-14",
+            "home_metrics": {
+                "l5_ppg": 108.5,
+                "l5_opp_ppg": 110.0,
+                "l5_diff": -1.5,
+                "l5_win_rate": "75%"
+            },
+            "away_metrics": {
+                "l5_ppg": 108.5,
+                "l5_opp_ppg": 110.0,
+                "l5_diff": -1.5,
+                "l5_win_rate": "50%"
+            },
+            "consensus_spread": "ATL -6.5",
+            "implied_total": "228.5",
+            "model_edge": "Active Edge Scan",
+            "home_starters": [
+                {
+                    "position": "PG",
+                    "name": "Guard 1",
+                    "pts": 15.0,
+                    "def_rating": 110.0
+                },
+                {
+                    "position": "SG",
+                    "name": "Guard 2",
+                    "pts": 14.0,
+                    "def_rating": 111.0
+                },
+                {
+                    "position": "SF",
+                    "name": "Forward 1",
+                    "pts": 18.0,
+                    "def_rating": 109.0
+                },
+                {
+                    "position": "PF",
+                    "name": "Forward 2",
+                    "pts": 12.0,
+                    "def_rating": 112.0
+                },
+                {
+                    "position": "C",
+                    "name": "Center 1",
+                    "pts": 16.0,
+                    "def_rating": 106.0
+                }
+            ],
+            "away_starters": [
+                {
+                    "position": "PG",
+                    "name": "Guard 1",
+                    "pts": 15.0,
+                    "def_rating": 110.0
+                },
+                {
+                    "position": "SG",
+                    "name": "Guard 2",
+                    "pts": 14.0,
+                    "def_rating": 111.0
+                },
+                {
+                    "position": "SF",
+                    "name": "Forward 1",
+                    "pts": 18.0,
+                    "def_rating": 109.0
+                },
+                {
+                    "position": "PF",
+                    "name": "Forward 2",
+                    "pts": 12.0,
+                    "def_rating": 112.0
+                },
+                {
+                    "position": "C",
+                    "name": "Center 1",
+                    "pts": 16.0,
+                    "def_rating": 106.0
+                }
+            ],
+            "h2h": {
+                "last_3_meetings": [
+                    {
+                        "date": "2026-03-12",
+                        "winner": "Atlanta Hawks",
+                        "score": "114 - 108"
+                    },
+                    {
+                        "date": "2026-01-05",
+                        "winner": "Indiana Pacers",
+                        "score": "120 - 115"
+                    },
+                    {
+                        "date": "2025-11-20",
+                        "winner": "Atlanta Hawks",
+                        "score": "109 - 102"
+                    }
+                ],
+                "home_h2h_wins": 2,
+                "away_h2h_wins": 1
+            },
+            "players": [
+                {
+                    "name": "Forward 2",
+                    "position": "PF",
+                    "prop": "Points",
+                    "line": 24.5,
+                    "l5_avg": 14.1,
+                    "hit_rate": "80% L5",
+                    "def_matchup_rating": "A (Favorable)",
+                    "vs_opponent_home": "27.2 PTS (L3 Home)",
+                    "vs_opponent_away": "25.0 PTS (L3 Away)"
+                }
+            ]
+        },
+        {
+            "id": "401910088",
+            "time": "Wed, December 2nd at 8:00 PM EST",
+            "home": "San Antonio Spurs",
+            "away": "Toronto Raptors",
+            "home_record": "17-5",
+            "away_record": "8-12",
+            "home_metrics": {
+                "l5_ppg": 108.5,
+                "l5_opp_ppg": 110.0,
+                "l5_diff": -1.5,
+                "l5_win_rate": "75%"
+            },
+            "away_metrics": {
+                "l5_ppg": 108.5,
+                "l5_opp_ppg": 110.0,
+                "l5_diff": -1.5,
+                "l5_win_rate": "50%"
+            },
+            "consensus_spread": "SA -13.5",
+            "implied_total": "215.5",
+            "model_edge": "Active Edge Scan",
+            "home_starters": [
+                {
+                    "position": "PG",
+                    "name": "Guard 1",
+                    "pts": 15.0,
+                    "def_rating": 110.0
+                },
+                {
+                    "position": "SG",
+                    "name": "Guard 2",
+                    "pts": 14.0,
+                    "def_rating": 111.0
+                },
+                {
+                    "position": "SF",
+                    "name": "Forward 1",
+                    "pts": 18.0,
+                    "def_rating": 109.0
+                },
+                {
+                    "position": "PF",
+                    "name": "Forward 2",
+                    "pts": 12.0,
+                    "def_rating": 112.0
+                },
+                {
+                    "position": "C",
+                    "name": "Center 1",
+                    "pts": 16.0,
+                    "def_rating": 106.0
+                }
+            ],
+            "away_starters": [
+                {
+                    "position": "PG",
+                    "name": "Guard 1",
+                    "pts": 15.0,
+                    "def_rating": 110.0
+                },
+                {
+                    "position": "SG",
+                    "name": "Guard 2",
+                    "pts": 14.0,
+                    "def_rating": 111.0
+                },
+                {
+                    "position": "SF",
+                    "name": "Forward 1",
+                    "pts": 18.0,
+                    "def_rating": 109.0
+                },
+                {
+                    "position": "PF",
+                    "name": "Forward 2",
+                    "pts": 12.0,
+                    "def_rating": 112.0
+                },
+                {
+                    "position": "C",
+                    "name": "Center 1",
+                    "pts": 16.0,
+                    "def_rating": 106.0
+                }
+            ],
+            "h2h": {
+                "last_3_meetings": [
+                    {
+                        "date": "2026-03-12",
+                        "winner": "San Antonio Spurs",
                         "score": "114 - 108"
                     },
                     {
@@ -585,7 +1069,7 @@
                     },
                     {
                         "date": "2025-11-20",
-                        "winner": "Houston Rockets",
+                        "winner": "San Antonio Spurs",
                         "score": "109 - 102"
                     }
                 ],
@@ -607,12 +1091,12 @@
             ]
         },
         {
-            "id": "401910073",
-            "time": "Tue, December 1st at 9:00 PM EST",
+            "id": "401910083",
+            "time": "Wed, December 2nd at 9:00 PM EST",
             "home": "Phoenix Suns",
-            "away": "LA Clippers",
-            "home_record": "9-10",
-            "away_record": "4-15",
+            "away": "Sacramento Kings",
+            "home_record": "9-11",
+            "away_record": "2-18",
             "home_metrics": {
                 "l5_ppg": 108.5,
                 "l5_opp_ppg": 110.0,
@@ -625,8 +1109,8 @@
                 "l5_diff": -1.5,
                 "l5_win_rate": "50%"
             },
-            "consensus_spread": "PHX -6.5",
-            "implied_total": "222.5",
+            "consensus_spread": "PHX -10.5",
+            "implied_total": "224.5",
             "model_edge": "Active Edge Scan",
             "home_starters": [
                 {
@@ -701,7 +1185,7 @@
                     },
                     {
                         "date": "2026-01-05",
-                        "winner": "LA Clippers",
+                        "winner": "Sacramento Kings",
                         "score": "120 - 115"
                     },
                     {
@@ -728,12 +1212,12 @@
             ]
         },
         {
-            "id": "401910075",
-            "time": "Tue, December 1st at 10:00 PM EST",
-            "home": "Golden State Warriors",
-            "away": "Utah Jazz",
-            "home_record": "11-9",
-            "away_record": "4-17",
+            "id": "401910084",
+            "time": "Wed, December 2nd at 10:30 PM EST",
+            "home": "LA Clippers",
+            "away": "Minnesota Timberwolves",
+            "home_record": "5-15",
+            "away_record": "16-6",
             "home_metrics": {
                 "l5_ppg": 108.5,
                 "l5_opp_ppg": 110.0,
@@ -746,7 +1230,7 @@
                 "l5_diff": -1.5,
                 "l5_win_rate": "50%"
             },
-            "consensus_spread": "GS -3.5",
+            "consensus_spread": "MIN -4.5",
             "implied_total": "216.5",
             "model_edge": "Active Edge Scan",
             "home_starters": [
@@ -817,128 +1301,7 @@
                 "last_3_meetings": [
                     {
                         "date": "2026-03-12",
-                        "winner": "Golden State Warriors",
-                        "score": "114 - 108"
-                    },
-                    {
-                        "date": "2026-01-05",
-                        "winner": "Utah Jazz",
-                        "score": "120 - 115"
-                    },
-                    {
-                        "date": "2025-11-20",
-                        "winner": "Golden State Warriors",
-                        "score": "109 - 102"
-                    }
-                ],
-                "home_h2h_wins": 2,
-                "away_h2h_wins": 1
-            },
-            "players": [
-                {
-                    "name": "Forward 2",
-                    "position": "PF",
-                    "prop": "Points",
-                    "line": 24.5,
-                    "l5_avg": 14.1,
-                    "hit_rate": "80% L5",
-                    "def_matchup_rating": "A (Favorable)",
-                    "vs_opponent_home": "27.2 PTS (L3 Home)",
-                    "vs_opponent_away": "25.0 PTS (L3 Away)"
-                }
-            ]
-        },
-        {
-            "id": "401910074",
-            "time": "Tue, December 1st at 11:00 PM EST",
-            "home": "Portland Trail Blazers",
-            "away": "Minnesota Timberwolves",
-            "home_record": "14-6",
-            "away_record": "15-6",
-            "home_metrics": {
-                "l5_ppg": 108.5,
-                "l5_opp_ppg": 110.0,
-                "l5_diff": -1.5,
-                "l5_win_rate": "75%"
-            },
-            "away_metrics": {
-                "l5_ppg": 108.5,
-                "l5_opp_ppg": 110.0,
-                "l5_diff": -1.5,
-                "l5_win_rate": "50%"
-            },
-            "consensus_spread": "POR -3.5",
-            "implied_total": "219.5",
-            "model_edge": "Active Edge Scan",
-            "home_starters": [
-                {
-                    "position": "PG",
-                    "name": "Guard 1",
-                    "pts": 15.0,
-                    "def_rating": 110.0
-                },
-                {
-                    "position": "SG",
-                    "name": "Guard 2",
-                    "pts": 14.0,
-                    "def_rating": 111.0
-                },
-                {
-                    "position": "SF",
-                    "name": "Forward 1",
-                    "pts": 18.0,
-                    "def_rating": 109.0
-                },
-                {
-                    "position": "PF",
-                    "name": "Forward 2",
-                    "pts": 12.0,
-                    "def_rating": 112.0
-                },
-                {
-                    "position": "C",
-                    "name": "Center 1",
-                    "pts": 16.0,
-                    "def_rating": 106.0
-                }
-            ],
-            "away_starters": [
-                {
-                    "position": "PG",
-                    "name": "Guard 1",
-                    "pts": 15.0,
-                    "def_rating": 110.0
-                },
-                {
-                    "position": "SG",
-                    "name": "Guard 2",
-                    "pts": 14.0,
-                    "def_rating": 111.0
-                },
-                {
-                    "position": "SF",
-                    "name": "Forward 1",
-                    "pts": 18.0,
-                    "def_rating": 109.0
-                },
-                {
-                    "position": "PF",
-                    "name": "Forward 2",
-                    "pts": 12.0,
-                    "def_rating": 112.0
-                },
-                {
-                    "position": "C",
-                    "name": "Center 1",
-                    "pts": 16.0,
-                    "def_rating": 106.0
-                }
-            ],
-            "h2h": {
-                "last_3_meetings": [
-                    {
-                        "date": "2026-03-12",
-                        "winner": "Portland Trail Blazers",
+                        "winner": "LA Clippers",
                         "score": "114 - 108"
                     },
                     {
@@ -948,7 +1311,7 @@
                     },
                     {
                         "date": "2025-11-20",
-                        "winner": "Portland Trail Blazers",
+                        "winner": "LA Clippers",
                         "score": "109 - 102"
                     }
                 ],
