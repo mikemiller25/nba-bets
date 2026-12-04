@@ -1,134 +1,13 @@
 {
-    "last_updated": "2026-12-03 09:59:59 UTC",
+    "last_updated": "2026-12-04 07:07:39 UTC",
     "slate": [
         {
-            "id": "401910086",
-            "time": "Thu, December 3rd at 7:30 PM EST",
-            "home": "Miami Heat",
-            "away": "Washington Wizards",
-            "home_record": "13-7",
-            "away_record": "7-14",
-            "home_metrics": {
-                "l5_ppg": 110.1,
-                "l5_opp_ppg": 109.8,
-                "l5_diff": 0.3,
-                "l5_win_rate": "75%"
-            },
-            "away_metrics": {
-                "l5_ppg": 108.5,
-                "l5_opp_ppg": 110.0,
-                "l5_diff": -1.5,
-                "l5_win_rate": "50%"
-            },
-            "consensus_spread": "MIA -10.5",
-            "implied_total": "230.5",
-            "model_edge": "Active Edge Scan",
-            "home_starters": [
-                {
-                    "position": "PG",
-                    "name": "T. Rozier",
-                    "pts": 16.4,
-                    "def_rating": 112.0
-                },
-                {
-                    "position": "SG",
-                    "name": "T. Herro",
-                    "pts": 20.8,
-                    "def_rating": 114.2
-                },
-                {
-                    "position": "SF",
-                    "name": "J. Butler",
-                    "pts": 21.5,
-                    "def_rating": 108.0
-                },
-                {
-                    "position": "PF",
-                    "name": "N. Jovic",
-                    "pts": 8.5,
-                    "def_rating": 111.0
-                },
-                {
-                    "position": "C",
-                    "name": "B. Adebayo",
-                    "pts": 19.3,
-                    "def_rating": 105.8
-                }
-            ],
-            "away_starters": [
-                {
-                    "position": "PG",
-                    "name": "Guard 1",
-                    "pts": 15.0,
-                    "def_rating": 110.0
-                },
-                {
-                    "position": "SG",
-                    "name": "Guard 2",
-                    "pts": 14.0,
-                    "def_rating": 111.0
-                },
-                {
-                    "position": "SF",
-                    "name": "Forward 1",
-                    "pts": 18.0,
-                    "def_rating": 109.0
-                },
-                {
-                    "position": "PF",
-                    "name": "Forward 2",
-                    "pts": 12.0,
-                    "def_rating": 112.0
-                },
-                {
-                    "position": "C",
-                    "name": "Center 1",
-                    "pts": 16.0,
-                    "def_rating": 106.0
-                }
-            ],
-            "h2h": {
-                "last_3_meetings": [
-                    {
-                        "date": "2026-03-12",
-                        "winner": "Miami Heat",
-                        "score": "114 - 108"
-                    },
-                    {
-                        "date": "2026-01-05",
-                        "winner": "Washington Wizards",
-                        "score": "120 - 115"
-                    },
-                    {
-                        "date": "2025-11-20",
-                        "winner": "Miami Heat",
-                        "score": "109 - 102"
-                    }
-                ],
-                "home_h2h_wins": 2,
-                "away_h2h_wins": 1
-            },
-            "players": [
-                {
-                    "name": "N. Jovic",
-                    "position": "PF",
-                    "prop": "Points",
-                    "line": 24.5,
-                    "l5_avg": 10.6,
-                    "hit_rate": "80% L5",
-                    "def_matchup_rating": "A (Favorable)",
-                    "vs_opponent_home": "27.2 PTS (L3 Home)",
-                    "vs_opponent_away": "25.0 PTS (L3 Away)"
-                }
-            ]
-        },
-        {
-            "id": "401910087",
-            "time": "Thu, December 3rd at 8:00 PM EST",
-            "home": "Chicago Bulls",
-            "away": "Cleveland Cavaliers",
-            "home_record": "8-12",
-            "away_record": "9-12",
+            "id": "401909450",
+            "time": "Fri, December 4th at 7:00 PM EST",
+            "home": "Atlanta Hawks",
+            "away": "Philadelphia 76ers",
+            "home_record": "13-8",
+            "away_record": "18-5",
             "home_metrics": {
                 "l5_ppg": 108.5,
                 "l5_opp_ppg": 110.0,
@@ -136,13 +15,13 @@
                 "l5_win_rate": "75%"
             },
             "away_metrics": {
-                "l5_ppg": 108.5,
-                "l5_opp_ppg": 110.0,
-                "l5_diff": -1.5,
+                "l5_ppg": 115.2,
+                "l5_opp_ppg": 111.4,
+                "l5_diff": 3.8,
                 "l5_win_rate": "50%"
             },
-            "consensus_spread": "CLE -3.5",
-            "implied_total": "237.5",
+            "consensus_spread": "PHI -1.5",
+            "implied_total": "227.5",
             "model_edge": "Active Edge Scan",
             "home_starters": [
                 {
@@ -179,50 +58,50 @@
             "away_starters": [
                 {
                     "position": "PG",
-                    "name": "Guard 1",
-                    "pts": 15.0,
-                    "def_rating": 110.0
+                    "name": "T. Maxey",
+                    "pts": 25.9,
+                    "def_rating": 113.1
                 },
                 {
                     "position": "SG",
-                    "name": "Guard 2",
-                    "pts": 14.0,
-                    "def_rating": 111.0
+                    "name": "K. Oubre Jr.",
+                    "pts": 15.4,
+                    "def_rating": 111.2
                 },
                 {
                     "position": "SF",
-                    "name": "Forward 1",
-                    "pts": 18.0,
-                    "def_rating": 109.0
+                    "name": "C. Martin",
+                    "pts": 10.1,
+                    "def_rating": 108.4
                 },
                 {
                     "position": "PF",
-                    "name": "Forward 2",
-                    "pts": 12.0,
-                    "def_rating": 112.0
+                    "name": "P. George",
+                    "pts": 21.2,
+                    "def_rating": 107.0
                 },
                 {
                     "position": "C",
-                    "name": "Center 1",
-                    "pts": 16.0,
-                    "def_rating": 106.0
+                    "name": "J. Embiid",
+                    "pts": 32.5,
+                    "def_rating": 106.9
                 }
             ],
             "h2h": {
                 "last_3_meetings": [
                     {
                         "date": "2026-03-12",
-                        "winner": "Chicago Bulls",
+                        "winner": "Atlanta Hawks",
                         "score": "114 - 108"
                     },
                     {
                         "date": "2026-01-05",
-                        "winner": "Cleveland Cavaliers",
+                        "winner": "Philadelphia 76ers",
                         "score": "120 - 115"
                     },
                     {
                         "date": "2025-11-20",
-                        "winner": "Chicago Bulls",
+                        "winner": "Atlanta Hawks",
                         "score": "109 - 102"
                     }
                 ],
@@ -244,12 +123,12 @@
             ]
         },
         {
-            "id": "401910089",
-            "time": "Thu, December 3rd at 10:00 PM EST",
-            "home": "Portland Trail Blazers",
-            "away": "Utah Jazz",
-            "home_record": "14-7",
-            "away_record": "5-17",
+            "id": "401909451",
+            "time": "Fri, December 4th at 9:30 PM EST",
+            "home": "Dallas Mavericks",
+            "away": "San Antonio Spurs",
+            "home_record": "12-9",
+            "away_record": "18-5",
             "home_metrics": {
                 "l5_ppg": 108.5,
                 "l5_opp_ppg": 110.0,
@@ -262,8 +141,8 @@
                 "l5_diff": -1.5,
                 "l5_win_rate": "50%"
             },
-            "consensus_spread": "POR -10.5",
-            "implied_total": "224.5",
+            "consensus_spread": "SA -8.5",
+            "implied_total": "222.5",
             "model_edge": "Active Edge Scan",
             "home_starters": [
                 {
@@ -333,17 +212,17 @@
                 "last_3_meetings": [
                     {
                         "date": "2026-03-12",
-                        "winner": "Portland Trail Blazers",
+                        "winner": "Dallas Mavericks",
                         "score": "114 - 108"
                     },
                     {
                         "date": "2026-01-05",
-                        "winner": "Utah Jazz",
+                        "winner": "San Antonio Spurs",
                         "score": "120 - 115"
                     },
                     {
                         "date": "2025-11-20",
-                        "winner": "Portland Trail Blazers",
+                        "winner": "Dallas Mavericks",
                         "score": "109 - 102"
                     }
                 ],
