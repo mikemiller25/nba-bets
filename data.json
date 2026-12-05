@@ -1,5 +1,5 @@
 {
-    "last_updated": "2026-12-05 16:12:06 UTC",
+    "last_updated": "2026-12-05 22:57:51 UTC",
     "slate": [
         {
             "id": "401909452",
@@ -21,7 +21,7 @@
                 "l5_win_rate": "50%"
             },
             "consensus_spread": "BOS -5.5",
-            "implied_total": "207.5",
+            "implied_total": "205.5",
             "model_edge": "Active Edge Scan",
             "home_starters": [
                 {
@@ -141,8 +141,8 @@
                 "l5_diff": -1.5,
                 "l5_win_rate": "50%"
             },
-            "consensus_spread": "POR -4.5",
-            "implied_total": "224.5",
+            "consensus_spread": "POR -3.5",
+            "implied_total": "223.5",
             "model_edge": "Active Edge Scan",
             "home_starters": [
                 {
