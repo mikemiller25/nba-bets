@@ -1,13 +1,13 @@
 {
-    "last_updated": "2026-12-04 23:41:10 UTC",
+    "last_updated": "2026-12-05 06:51:33 UTC",
     "slate": [
         {
-            "id": "401909450",
-            "time": "Fri, December 4th at 7:00 PM EST",
-            "home": "Atlanta Hawks",
-            "away": "Philadelphia 76ers",
-            "home_record": "13-8",
-            "away_record": "18-5",
+            "id": "401909452",
+            "time": "Sat, December 5th at 7:30 PM EST",
+            "home": "Detroit Pistons",
+            "away": "Boston Celtics",
+            "home_record": "14-7",
+            "away_record": "14-8",
             "home_metrics": {
                 "l5_ppg": 108.5,
                 "l5_opp_ppg": 110.0,
@@ -15,13 +15,13 @@
                 "l5_win_rate": "75%"
             },
             "away_metrics": {
-                "l5_ppg": 115.2,
-                "l5_opp_ppg": 111.4,
-                "l5_diff": 3.8,
+                "l5_ppg": 118.4,
+                "l5_opp_ppg": 105.2,
+                "l5_diff": 13.2,
                 "l5_win_rate": "50%"
             },
-            "consensus_spread": "PHI -1.5",
-            "implied_total": "226.5",
+            "consensus_spread": "BOS -4.5",
+            "implied_total": "206.5",
             "model_edge": "Active Edge Scan",
             "home_starters": [
                 {
@@ -58,50 +58,50 @@
             "away_starters": [
                 {
                     "position": "PG",
-                    "name": "T. Maxey",
-                    "pts": 25.9,
-                    "def_rating": 113.1
+                    "name": "J. Holiday",
+                    "pts": 12.8,
+                    "def_rating": 107.1
                 },
                 {
                     "position": "SG",
-                    "name": "K. Oubre Jr.",
-                    "pts": 15.4,
-                    "def_rating": 111.2
+                    "name": "D. White",
+                    "pts": 15.2,
+                    "def_rating": 106.4
                 },
                 {
                     "position": "SF",
-                    "name": "C. Martin",
-                    "pts": 10.1,
-                    "def_rating": 108.4
+                    "name": "J. Brown",
+                    "pts": 23.0,
+                    "def_rating": 108.2
                 },
                 {
                     "position": "PF",
-                    "name": "P. George",
-                    "pts": 21.2,
-                    "def_rating": 107.0
+                    "name": "J. Tatum",
+                    "pts": 27.2,
+                    "def_rating": 108.9
                 },
                 {
                     "position": "C",
-                    "name": "J. Embiid",
-                    "pts": 32.5,
-                    "def_rating": 106.9
+                    "name": "K. Porzingis",
+                    "pts": 19.8,
+                    "def_rating": 104.5
                 }
             ],
             "h2h": {
                 "last_3_meetings": [
                     {
                         "date": "2026-03-12",
-                        "winner": "Atlanta Hawks",
+                        "winner": "Detroit Pistons",
                         "score": "114 - 108"
                     },
                     {
                         "date": "2026-01-05",
-                        "winner": "Philadelphia 76ers",
+                        "winner": "Boston Celtics",
                         "score": "120 - 115"
                     },
                     {
                         "date": "2025-11-20",
-                        "winner": "Atlanta Hawks",
+                        "winner": "Detroit Pistons",
                         "score": "109 - 102"
                     }
                 ],
@@ -123,12 +123,12 @@
             ]
         },
         {
-            "id": "401909451",
-            "time": "Fri, December 4th at 9:30 PM EST",
-            "home": "Dallas Mavericks",
-            "away": "San Antonio Spurs",
-            "home_record": "12-9",
-            "away_record": "18-5",
+            "id": "401909453",
+            "time": "Sat, December 5th at 10:00 PM EST",
+            "home": "Portland Trail Blazers",
+            "away": "Memphis Grizzlies",
+            "home_record": "15-7",
+            "away_record": "15-8",
             "home_metrics": {
                 "l5_ppg": 108.5,
                 "l5_opp_ppg": 110.0,
@@ -141,7 +141,7 @@
                 "l5_diff": -1.5,
                 "l5_win_rate": "50%"
             },
-            "consensus_spread": "SA -8.5",
+            "consensus_spread": "POR -3.5",
             "implied_total": "224.5",
             "model_edge": "Active Edge Scan",
             "home_starters": [
@@ -212,17 +212,17 @@
                 "last_3_meetings": [
                     {
                         "date": "2026-03-12",
-                        "winner": "Dallas Mavericks",
+                        "winner": "Portland Trail Blazers",
                         "score": "114 - 108"
                     },
                     {
                         "date": "2026-01-05",
-                        "winner": "San Antonio Spurs",
+                        "winner": "Memphis Grizzlies",
                         "score": "120 - 115"
                     },
                     {
                         "date": "2025-11-20",
-                        "winner": "Dallas Mavericks",
+                        "winner": "Portland Trail Blazers",
                         "score": "109 - 102"
                     }
                 ],
