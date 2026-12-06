@@ -1,9 +1,9 @@
 {
-    "last_updated": "2026-12-06 13:01:51 UTC",
+    "last_updated": "2026-12-06 21:40:11 UTC",
     "slate": [
         {
             "id": "401937096",
-            "time": "Sun, December 6th at 3:30 PM EST",
+            "time": "1:02 - 2nd Quarter",
             "home": "Houston Rockets",
             "away": "Phoenix Suns",
             "home_record": "17-5",
@@ -20,8 +20,8 @@
                 "l5_diff": -1.5,
                 "l5_win_rate": "50%"
             },
-            "consensus_spread": "HOU -9.5",
-            "implied_total": "220.5",
+            "consensus_spread": "Spread TBD",
+            "implied_total": "N/A",
             "model_edge": "Active Edge Scan",
             "home_starters": [
                 {
@@ -263,7 +263,7 @@
                 "l5_win_rate": "50%"
             },
             "consensus_spread": "CLE -1.5",
-            "implied_total": "223.5",
+            "implied_total": "221.5",
             "model_edge": "Active Edge Scan",
             "home_starters": [
                 {
@@ -383,8 +383,8 @@
                 "l5_diff": -1.5,
                 "l5_win_rate": "50%"
             },
-            "consensus_spread": "NY -10.5",
-            "implied_total": "218.5",
+            "consensus_spread": "NY -9.5",
+            "implied_total": "216.5",
             "model_edge": "Active Edge Scan",
             "home_starters": [
                 {
@@ -625,7 +625,7 @@
                 "l5_diff": -1.5,
                 "l5_win_rate": "50%"
             },
-            "consensus_spread": "LAL -2.5",
+            "consensus_spread": "OKC -1.5",
             "implied_total": "224.5",
             "model_edge": "Active Edge Scan",
             "home_starters": [
@@ -747,7 +747,7 @@
                 "l5_win_rate": "50%"
             },
             "consensus_spread": "DEN -14.5",
-            "implied_total": "229.5",
+            "implied_total": "230.5",
             "model_edge": "Active Edge Scan",
             "home_starters": [
                 {
