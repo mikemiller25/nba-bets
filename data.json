@@ -1,5 +1,5 @@
 {
-    "last_updated": "2026-12-10 06:38:37 UTC",
+    "last_updated": "2026-12-10 23:51:54 UTC",
     "slate": [
         {
             "id": "401937107",
@@ -21,7 +21,7 @@
                 "l5_win_rate": "50%"
             },
             "consensus_spread": "NY -4.5",
-            "implied_total": "207.5",
+            "implied_total": "208.5",
             "model_edge": "Active Edge Scan",
             "home_starters": [
                 {
@@ -141,8 +141,8 @@
                 "l5_diff": -1.5,
                 "l5_win_rate": "50%"
             },
-            "consensus_spread": "ORL -7.5",
-            "implied_total": "220.5",
+            "consensus_spread": "ORL -9.5",
+            "implied_total": "221.5",
             "model_edge": "Active Edge Scan",
             "home_starters": [
                 {
@@ -263,7 +263,7 @@
                 "l5_win_rate": "50%"
             },
             "consensus_spread": "IND -5.5",
-            "implied_total": "232.5",
+            "implied_total": "234.5",
             "model_edge": "Active Edge Scan",
             "home_starters": [
                 {
@@ -383,7 +383,7 @@
                 "l5_diff": -1.5,
                 "l5_win_rate": "50%"
             },
-            "consensus_spread": "PHI -5.5",
+            "consensus_spread": "PHI -4.5",
             "implied_total": "214.5",
             "model_edge": "Active Edge Scan",
             "home_starters": [
@@ -504,8 +504,8 @@
                 "l5_diff": -1.5,
                 "l5_win_rate": "50%"
             },
-            "consensus_spread": "BKN -1.5",
-            "implied_total": "231.5",
+            "consensus_spread": "NO -1.5",
+            "implied_total": "228.5",
             "model_edge": "Active Edge Scan",
             "home_starters": [
                 {
@@ -625,7 +625,7 @@
                 "l5_diff": -1.5,
                 "l5_win_rate": "50%"
             },
-            "consensus_spread": "MIA -1.5",
+            "consensus_spread": "MIA -2.5",
             "implied_total": "235.5",
             "model_edge": "Active Edge Scan",
             "home_starters": [
@@ -746,8 +746,8 @@
                 "l5_diff": -1.5,
                 "l5_win_rate": "50%"
             },
-            "consensus_spread": "TOR -6.5",
-            "implied_total": "226.5",
+            "consensus_spread": "TOR -7.5",
+            "implied_total": "228.5",
             "model_edge": "Active Edge Scan",
             "home_starters": [
                 {
@@ -989,7 +989,7 @@
                 "l5_win_rate": "50%"
             },
             "consensus_spread": "OKC -3.5",
-            "implied_total": "220.5",
+            "implied_total": "223.5",
             "model_edge": "Active Edge Scan",
             "home_starters": [
                 {
@@ -1110,7 +1110,7 @@
                 "l5_win_rate": "50%"
             },
             "consensus_spread": "DEN -1.5",
-            "implied_total": "231.5",
+            "implied_total": "232.5",
             "model_edge": "Active Edge Scan",
             "home_starters": [
                 {
@@ -1351,8 +1351,8 @@
                 "l5_diff": -1.5,
                 "l5_win_rate": "50%"
             },
-            "consensus_spread": "MIN -9.5",
-            "implied_total": "217.5",
+            "consensus_spread": "MIN -10.5",
+            "implied_total": "216.5",
             "model_edge": "Active Edge Scan",
             "home_starters": [
                 {
@@ -1472,8 +1472,8 @@
                 "l5_diff": -1.5,
                 "l5_win_rate": "50%"
             },
-            "consensus_spread": "HOU -8.5",
-            "implied_total": "221.5",
+            "consensus_spread": "HOU -9.5",
+            "implied_total": "220.5",
             "model_edge": "Active Edge Scan",
             "home_starters": [
                 {
