@@ -1,12 +1,12 @@
 {
-    "last_updated": "2026-12-17 00:47:44 UTC",
+    "last_updated": "2026-12-17 06:58:07 UTC",
     "slate": [
         {
             "id": "401910130",
             "time": "Thu, December 17th at 7:00 PM EST",
             "home": "Indiana Pacers",
             "away": "Portland Trail Blazers",
-            "home_record": "10-15",
+            "home_record": "11-15",
             "away_record": "15-11",
             "home_metrics": {
                 "l5_ppg": 108.5,
@@ -20,8 +20,8 @@
                 "l5_diff": -1.5,
                 "l5_win_rate": "50%"
             },
-            "consensus_spread": "Spread TBD",
-            "implied_total": "N/A",
+            "consensus_spread": "POR -1.5",
+            "implied_total": "226.5",
             "model_edge": "Active Edge Scan",
             "home_starters": [
                 {
@@ -128,7 +128,7 @@
             "home": "Philadelphia 76ers",
             "away": "Dallas Mavericks",
             "home_record": "18-9",
-            "away_record": "14-10",
+            "away_record": "15-10",
             "home_metrics": {
                 "l5_ppg": 115.2,
                 "l5_opp_ppg": 111.4,
@@ -141,8 +141,8 @@
                 "l5_diff": -1.5,
                 "l5_win_rate": "50%"
             },
-            "consensus_spread": "Spread TBD",
-            "implied_total": "N/A",
+            "consensus_spread": "PHI -7.5",
+            "implied_total": "223.5",
             "model_edge": "Active Edge Scan",
             "home_starters": [
                 {
@@ -262,8 +262,8 @@
                 "l5_diff": -1.5,
                 "l5_win_rate": "50%"
             },
-            "consensus_spread": "Spread TBD",
-            "implied_total": "N/A",
+            "consensus_spread": "DEN -4.5",
+            "implied_total": "233.5",
             "model_edge": "Active Edge Scan",
             "home_starters": [
                 {
