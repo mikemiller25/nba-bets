@@ -1,9 +1,9 @@
 {
-    "last_updated": "2026-12-19 20:07:45 UTC",
+    "last_updated": "2026-12-19 23:46:59 UTC",
     "slate": [
         {
             "id": "401910145",
-            "time": "Sat, December 19th at 6:00 PM EST",
+            "time": "7:49 - 2nd Quarter",
             "home": "Charlotte Hornets",
             "away": "Portland Trail Blazers",
             "home_record": "9-17",
@@ -20,8 +20,8 @@
                 "l5_diff": -1.5,
                 "l5_win_rate": "50%"
             },
-            "consensus_spread": "POR -3.5",
-            "implied_total": "213.5",
+            "consensus_spread": "Spread TBD",
+            "implied_total": "N/A",
             "model_edge": "Active Edge Scan",
             "home_starters": [
                 {
@@ -141,8 +141,8 @@
                 "l5_diff": -1.5,
                 "l5_win_rate": "50%"
             },
-            "consensus_spread": "ATL -4.5",
-            "implied_total": "216.5",
+            "consensus_spread": "ATL -3.5",
+            "implied_total": "217.5",
             "model_edge": "Active Edge Scan",
             "home_starters": [
                 {
@@ -262,8 +262,8 @@
                 "l5_diff": -1.5,
                 "l5_win_rate": "50%"
             },
-            "consensus_spread": "DAL -6.5",
-            "implied_total": "226.5",
+            "consensus_spread": "DAL -5.5",
+            "implied_total": "227.5",
             "model_edge": "Active Edge Scan",
             "home_starters": [
                 {
