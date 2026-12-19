@@ -1,5 +1,5 @@
 {
-    "last_updated": "2026-12-19 05:59:24 UTC",
+    "last_updated": "2026-12-19 11:52:42 UTC",
     "slate": [
         {
             "id": "401910145",
@@ -383,8 +383,8 @@
                 "l5_diff": -1.5,
                 "l5_win_rate": "50%"
             },
-            "consensus_spread": "DEN -4.5",
-            "implied_total": "231.5",
+            "consensus_spread": "DEN -5.5",
+            "implied_total": "232.5",
             "model_edge": "Active Edge Scan",
             "home_starters": [
                 {
