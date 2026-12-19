@@ -1,12 +1,12 @@
 {
-    "last_updated": "2026-12-19 00:20:04 UTC",
+    "last_updated": "2026-12-19 05:59:24 UTC",
     "slate": [
         {
             "id": "401910145",
             "time": "Sat, December 19th at 6:00 PM EST",
             "home": "Charlotte Hornets",
             "away": "Portland Trail Blazers",
-            "home_record": "8-17",
+            "home_record": "9-17",
             "away_record": "16-11",
             "home_metrics": {
                 "l5_ppg": 108.5,
@@ -20,8 +20,8 @@
                 "l5_diff": -1.5,
                 "l5_win_rate": "50%"
             },
-            "consensus_spread": "Spread TBD",
-            "implied_total": "N/A",
+            "consensus_spread": "POR -4.5",
+            "implied_total": "212.5",
             "model_edge": "Active Edge Scan",
             "home_starters": [
                 {
@@ -128,7 +128,7 @@
             "home": "Atlanta Hawks",
             "away": "Orlando Magic",
             "home_record": "16-10",
-            "away_record": "13-12",
+            "away_record": "14-12",
             "home_metrics": {
                 "l5_ppg": 108.5,
                 "l5_opp_ppg": 110.0,
@@ -141,8 +141,8 @@
                 "l5_diff": -1.5,
                 "l5_win_rate": "50%"
             },
-            "consensus_spread": "Spread TBD",
-            "implied_total": "N/A",
+            "consensus_spread": "ATL -4.5",
+            "implied_total": "218.5",
             "model_edge": "Active Edge Scan",
             "home_starters": [
                 {
@@ -249,7 +249,7 @@
             "home": "Dallas Mavericks",
             "away": "Chicago Bulls",
             "home_record": "15-11",
-            "away_record": "11-15",
+            "away_record": "12-15",
             "home_metrics": {
                 "l5_ppg": 108.5,
                 "l5_opp_ppg": 110.0,
@@ -262,8 +262,8 @@
                 "l5_diff": -1.5,
                 "l5_win_rate": "50%"
             },
-            "consensus_spread": "Spread TBD",
-            "implied_total": "N/A",
+            "consensus_spread": "DAL -6.5",
+            "implied_total": "228.5",
             "model_edge": "Active Edge Scan",
             "home_starters": [
                 {
@@ -370,7 +370,7 @@
             "home": "Denver Nuggets",
             "away": "Los Angeles Lakers",
             "home_record": "14-11",
-            "away_record": "20-6",
+            "away_record": "21-6",
             "home_metrics": {
                 "l5_ppg": 108.5,
                 "l5_opp_ppg": 110.0,
@@ -383,8 +383,8 @@
                 "l5_diff": -1.5,
                 "l5_win_rate": "50%"
             },
-            "consensus_spread": "Spread TBD",
-            "implied_total": "N/A",
+            "consensus_spread": "DEN -4.5",
+            "implied_total": "231.5",
             "model_edge": "Active Edge Scan",
             "home_starters": [
                 {
