@@ -1,13 +1,13 @@
 {
-    "last_updated": "2026-12-20 19:56:54 UTC",
+    "last_updated": "2026-12-20 23:20:20 UTC",
     "slate": [
         {
             "id": "401910149",
-            "time": "Sun, December 20th at 3:00 PM EST",
+            "time": "Final",
             "home": "Brooklyn Nets",
             "away": "Washington Wizards",
-            "home_record": "9-18",
-            "away_record": "10-18",
+            "home_record": "10-18",
+            "away_record": "10-19",
             "home_metrics": {
                 "l5_ppg": 108.5,
                 "l5_opp_ppg": 110.0,
@@ -20,8 +20,8 @@
                 "l5_diff": -1.5,
                 "l5_win_rate": "50%"
             },
-            "consensus_spread": "BKN -1.5",
-            "implied_total": "223.5",
+            "consensus_spread": "Spread TBD",
+            "implied_total": "N/A",
             "model_edge": "Active Edge Scan",
             "home_starters": [
                 {
@@ -124,11 +124,11 @@
         },
         {
             "id": "401910150",
-            "time": "Sun, December 20th at 3:30 PM EST",
+            "time": "Final",
             "home": "Toronto Raptors",
             "away": "Houston Rockets",
-            "home_record": "11-16",
-            "away_record": "21-7",
+            "home_record": "12-16",
+            "away_record": "21-8",
             "home_metrics": {
                 "l5_ppg": 108.5,
                 "l5_opp_ppg": 110.0,
@@ -141,8 +141,8 @@
                 "l5_diff": -1.5,
                 "l5_win_rate": "50%"
             },
-            "consensus_spread": "HOU -8.5",
-            "implied_total": "222.5",
+            "consensus_spread": "Spread TBD",
+            "implied_total": "N/A",
             "model_edge": "Active Edge Scan",
             "home_starters": [
                 {
@@ -245,7 +245,7 @@
         },
         {
             "id": "401910151",
-            "time": "Sun, December 20th at 4:00 PM EST",
+            "time": "26.3 - 4th Quarter",
             "home": "Memphis Grizzlies",
             "away": "Phoenix Suns",
             "home_record": "19-10",
@@ -262,8 +262,8 @@
                 "l5_diff": -1.5,
                 "l5_win_rate": "50%"
             },
-            "consensus_spread": "MEM -5.5",
-            "implied_total": "220.5",
+            "consensus_spread": "Spread TBD",
+            "implied_total": "N/A",
             "model_edge": "Active Edge Scan",
             "home_starters": [
                 {
@@ -366,7 +366,7 @@
         },
         {
             "id": "401910152",
-            "time": "Sun, December 20th at 6:00 PM EST",
+            "time": "8:57 - 1st Quarter",
             "home": "Cleveland Cavaliers",
             "away": "Utah Jazz",
             "home_record": "11-17",
@@ -383,8 +383,8 @@
                 "l5_diff": -1.5,
                 "l5_win_rate": "50%"
             },
-            "consensus_spread": "CLE -7.5",
-            "implied_total": "237.5",
+            "consensus_spread": "Spread TBD",
+            "implied_total": "N/A",
             "model_edge": "Active Edge Scan",
             "home_starters": [
                 {
@@ -487,7 +487,7 @@
         },
         {
             "id": "401910153",
-            "time": "Sun, December 20th at 6:00 PM EST",
+            "time": "7:57 - 1st Quarter",
             "home": "Miami Heat",
             "away": "Sacramento Kings",
             "home_record": "18-9",
@@ -504,8 +504,8 @@
                 "l5_diff": -1.5,
                 "l5_win_rate": "50%"
             },
-            "consensus_spread": "MIA -13.5",
-            "implied_total": "232.5",
+            "consensus_spread": "Spread TBD",
+            "implied_total": "N/A",
             "model_edge": "Active Edge Scan",
             "home_starters": [
                 {
@@ -625,7 +625,7 @@
                 "l5_diff": -1.5,
                 "l5_win_rate": "50%"
             },
-            "consensus_spread": "OKC -1.5",
+            "consensus_spread": "ATL -1.5",
             "implied_total": "229.5",
             "model_edge": "Active Edge Scan",
             "home_starters": [
@@ -747,7 +747,7 @@
                 "l5_win_rate": "50%"
             },
             "consensus_spread": "SA -10.5",
-            "implied_total": "224.5",
+            "implied_total": "225.5",
             "model_edge": "Active Edge Scan",
             "home_starters": [
                 {
@@ -1109,7 +1109,7 @@
                 "l5_diff": -1.5,
                 "l5_win_rate": "50%"
             },
-            "consensus_spread": "IND -5.5",
+            "consensus_spread": "IND -4.5",
             "implied_total": "224.5",
             "model_edge": "Active Edge Scan",
             "home_starters": [
