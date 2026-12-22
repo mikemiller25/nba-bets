@@ -1,5 +1,5 @@
 {
-    "last_updated": "2026-12-22 18:57:35 UTC",
+    "last_updated": "2026-12-22 23:46:07 UTC",
     "slate": [
         {
             "id": "401910169",
@@ -20,7 +20,7 @@
                 "l5_diff": -1.5,
                 "l5_win_rate": "50%"
             },
-            "consensus_spread": "WSH -1.5",
+            "consensus_spread": "TOR -1.5",
             "implied_total": "221.5",
             "model_edge": "Active Edge Scan",
             "home_starters": [
@@ -142,7 +142,7 @@
                 "l5_win_rate": "50%"
             },
             "consensus_spread": "OKC -1.5",
-            "implied_total": "218.5",
+            "implied_total": "217.5",
             "model_edge": "Active Edge Scan",
             "home_starters": [
                 {
@@ -262,8 +262,8 @@
                 "l5_diff": -1.5,
                 "l5_win_rate": "50%"
             },
-            "consensus_spread": "GS -2.5",
-            "implied_total": "227.5",
+            "consensus_spread": "DAL -3.5",
+            "implied_total": "221.5",
             "model_edge": "Active Edge Scan",
             "home_starters": [
                 {
