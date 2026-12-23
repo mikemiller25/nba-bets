@@ -1,5 +1,5 @@
 {
-    "last_updated": "2026-12-23 13:23:17 UTC",
+    "last_updated": "2026-12-23 19:50:50 UTC",
     "slate": [
         {
             "id": "401910172",
@@ -20,7 +20,7 @@
                 "l5_diff": -1.5,
                 "l5_win_rate": "50%"
             },
-            "consensus_spread": "ATL -1.5",
+            "consensus_spread": "ATL -2.5",
             "implied_total": "219.5",
             "model_edge": "Active Edge Scan",
             "home_starters": [
@@ -142,7 +142,7 @@
                 "l5_win_rate": "50%"
             },
             "consensus_spread": "ORL -3.5",
-            "implied_total": "208.5",
+            "implied_total": "207.5",
             "model_edge": "Active Edge Scan",
             "home_starters": [
                 {
@@ -262,8 +262,8 @@
                 "l5_diff": -1.5,
                 "l5_win_rate": "50%"
             },
-            "consensus_spread": "CLE -7.5",
-            "implied_total": "227.5",
+            "consensus_spread": "CLE -8.5",
+            "implied_total": "224.5",
             "model_edge": "Active Edge Scan",
             "home_starters": [
                 {
@@ -383,7 +383,7 @@
                 "l5_diff": -1.5,
                 "l5_win_rate": "50%"
             },
-            "consensus_spread": "BOS -9.5",
+            "consensus_spread": "BOS -10.5",
             "implied_total": "215.5",
             "model_edge": "Active Edge Scan",
             "home_starters": [
@@ -505,7 +505,7 @@
                 "l5_win_rate": "50%"
             },
             "consensus_spread": "SA -11.5",
-            "implied_total": "216.5",
+            "implied_total": "215.5",
             "model_edge": "Active Edge Scan",
             "home_starters": [
                 {
@@ -625,7 +625,7 @@
                 "l5_diff": -1.5,
                 "l5_win_rate": "50%"
             },
-            "consensus_spread": "MIA -8.5",
+            "consensus_spread": "MIA -9.5",
             "implied_total": "236.5",
             "model_edge": "Active Edge Scan",
             "home_starters": [
@@ -867,8 +867,8 @@
                 "l5_diff": -1.5,
                 "l5_win_rate": "50%"
             },
-            "consensus_spread": "HOU -6.5",
-            "implied_total": "224.5",
+            "consensus_spread": "HOU -5.5",
+            "implied_total": "225.5",
             "model_edge": "Active Edge Scan",
             "home_starters": [
                 {
@@ -989,7 +989,7 @@
                 "l5_win_rate": "50%"
             },
             "consensus_spread": "MEM -6.5",
-            "implied_total": "216.5",
+            "implied_total": "217.5",
             "model_edge": "Active Edge Scan",
             "home_starters": [
                 {
@@ -1109,8 +1109,8 @@
                 "l5_diff": -1.5,
                 "l5_win_rate": "50%"
             },
-            "consensus_spread": "MIN -10.5",
-            "implied_total": "228.5",
+            "consensus_spread": "MIN -11.5",
+            "implied_total": "227.5",
             "model_edge": "Active Edge Scan",
             "home_starters": [
                 {
@@ -1230,8 +1230,8 @@
                 "l5_diff": -1.5,
                 "l5_win_rate": "50%"
             },
-            "consensus_spread": "NO -1.5",
-            "implied_total": "227.5",
+            "consensus_spread": "OKC -2.5",
+            "implied_total": "226.5",
             "model_edge": "Active Edge Scan",
             "home_starters": [
                 {
@@ -1352,7 +1352,7 @@
                 "l5_win_rate": "50%"
             },
             "consensus_spread": "PHX -2.5",
-            "implied_total": "225.5",
+            "implied_total": "224.5",
             "model_edge": "Active Edge Scan",
             "home_starters": [
                 {
@@ -1472,8 +1472,8 @@
                 "l5_diff": -1.5,
                 "l5_win_rate": "50%"
             },
-            "consensus_spread": "LAL -4.5",
-            "implied_total": "233.5",
+            "consensus_spread": "LAL -3.5",
+            "implied_total": "234.5",
             "model_edge": "Active Edge Scan",
             "home_starters": [
                 {
@@ -1593,8 +1593,8 @@
                 "l5_diff": -1.5,
                 "l5_win_rate": "50%"
             },
-            "consensus_spread": "DAL -6.5",
-            "implied_total": "225.5",
+            "consensus_spread": "DAL -7.5",
+            "implied_total": "227.5",
             "model_edge": "Active Edge Scan",
             "home_starters": [
                 {
@@ -1715,7 +1715,7 @@
                 "l5_win_rate": "50%"
             },
             "consensus_spread": "GS -4.5",
-            "implied_total": "227.5",
+            "implied_total": "229.5",
             "model_edge": "Active Edge Scan",
             "home_starters": [
                 {
