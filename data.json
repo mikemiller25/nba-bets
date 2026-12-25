@@ -1,13 +1,13 @@
 {
-    "last_updated": "2026-12-25 17:31:39 UTC",
+    "last_updated": "2026-12-25 22:37:53 UTC",
     "slate": [
         {
             "id": "401909097",
-            "time": "2:53 - 1st Quarter",
+            "time": "Final",
             "home": "New York Knicks",
             "away": "San Antonio Spurs",
-            "home_record": "15-15",
-            "away_record": "26-6",
+            "home_record": "15-16",
+            "away_record": "27-6",
             "home_metrics": {
                 "l5_ppg": 112.8,
                 "l5_opp_ppg": 103.5,
@@ -124,11 +124,11 @@
         },
         {
             "id": "401909098",
-            "time": "Fri, December 25th at 2:30 PM EST",
+            "time": "Final",
             "home": "Boston Celtics",
             "away": "Miami Heat",
-            "home_record": "22-8",
-            "away_record": "20-10",
+            "home_record": "23-8",
+            "away_record": "20-11",
             "home_metrics": {
                 "l5_ppg": 118.4,
                 "l5_opp_ppg": 105.2,
@@ -141,8 +141,8 @@
                 "l5_diff": 0.3,
                 "l5_win_rate": "50%"
             },
-            "consensus_spread": "BOS -6.5",
-            "implied_total": "226.5",
+            "consensus_spread": "Spread TBD",
+            "implied_total": "N/A",
             "model_edge": "Active Edge Scan",
             "home_starters": [
                 {
@@ -245,7 +245,7 @@
         },
         {
             "id": "401909099",
-            "time": "Fri, December 25th at 5:00 PM EST",
+            "time": "3:49 - 1st Quarter",
             "home": "Los Angeles Lakers",
             "away": "Philadelphia 76ers",
             "home_record": "23-7",
@@ -262,8 +262,8 @@
                 "l5_diff": 3.8,
                 "l5_win_rate": "50%"
             },
-            "consensus_spread": "LAL -1.5",
-            "implied_total": "219.5",
+            "consensus_spread": "Spread TBD",
+            "implied_total": "N/A",
             "model_edge": "Active Edge Scan",
             "home_starters": [
                 {
