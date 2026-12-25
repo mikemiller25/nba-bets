@@ -1,5 +1,5 @@
 {
-    "last_updated": "2026-12-25 02:16:05 UTC",
+    "last_updated": "2026-12-25 10:00:51 UTC",
     "slate": [
         {
             "id": "401909097",
@@ -21,7 +21,7 @@
                 "l5_win_rate": "50%"
             },
             "consensus_spread": "SA -5.5",
-            "implied_total": "213.5",
+            "implied_total": "212.5",
             "model_edge": "Active Edge Scan",
             "home_starters": [
                 {
@@ -263,7 +263,7 @@
                 "l5_win_rate": "50%"
             },
             "consensus_spread": "PHI -1.5",
-            "implied_total": "220.5",
+            "implied_total": "219.5",
             "model_edge": "Active Edge Scan",
             "home_starters": [
                 {
