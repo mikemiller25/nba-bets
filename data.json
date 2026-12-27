@@ -1,5 +1,5 @@
 {
-    "last_updated": "2026-12-27 00:26:37 UTC",
+    "last_updated": "2026-12-27 06:55:54 UTC",
     "slate": [
         {
             "id": "401910195",
@@ -20,8 +20,8 @@
                 "l5_diff": -1.5,
                 "l5_win_rate": "50%"
             },
-            "consensus_spread": "HOU -13.5",
-            "implied_total": "216.5",
+            "consensus_spread": "HOU -15.5",
+            "implied_total": "218.5",
             "model_edge": "Active Edge Scan",
             "home_starters": [
                 {
@@ -141,8 +141,8 @@
                 "l5_diff": -1.5,
                 "l5_win_rate": "50%"
             },
-            "consensus_spread": "Spread TBD",
-            "implied_total": "N/A",
+            "consensus_spread": "CLE -11.5",
+            "implied_total": "228.5",
             "model_edge": "Active Edge Scan",
             "home_starters": [
                 {
@@ -262,8 +262,8 @@
                 "l5_diff": -1.5,
                 "l5_win_rate": "50%"
             },
-            "consensus_spread": "Spread TBD",
-            "implied_total": "N/A",
+            "consensus_spread": "MIA -9.5",
+            "implied_total": "218.5",
             "model_edge": "Active Edge Scan",
             "home_starters": [
                 {
@@ -370,7 +370,7 @@
             "home": "New York Knicks",
             "away": "Brooklyn Nets",
             "home_record": "15-16",
-            "away_record": "11-19",
+            "away_record": "12-19",
             "home_metrics": {
                 "l5_ppg": 112.8,
                 "l5_opp_ppg": 103.5,
@@ -383,8 +383,8 @@
                 "l5_diff": -1.5,
                 "l5_win_rate": "50%"
             },
-            "consensus_spread": "Spread TBD",
-            "implied_total": "N/A",
+            "consensus_spread": "NY -11.5",
+            "implied_total": "213.5",
             "model_edge": "Active Edge Scan",
             "home_starters": [
                 {
@@ -490,7 +490,7 @@
             "time": "Sun, December 27th at 6:00 PM EST",
             "home": "Orlando Magic",
             "away": "Milwaukee Bucks",
-            "home_record": "15-14",
+            "home_record": "16-14",
             "away_record": "5-27",
             "home_metrics": {
                 "l5_ppg": 108.5,
@@ -504,8 +504,8 @@
                 "l5_diff": -1.5,
                 "l5_win_rate": "50%"
             },
-            "consensus_spread": "Spread TBD",
-            "implied_total": "N/A",
+            "consensus_spread": "ORL -7.5",
+            "implied_total": "220.5",
             "model_edge": "Active Edge Scan",
             "home_starters": [
                 {
@@ -612,7 +612,7 @@
             "home": "Sacramento Kings",
             "away": "Utah Jazz",
             "home_record": "4-25",
-            "away_record": "8-23",
+            "away_record": "8-24",
             "home_metrics": {
                 "l5_ppg": 108.5,
                 "l5_opp_ppg": 110.0,
@@ -625,8 +625,8 @@
                 "l5_diff": -1.5,
                 "l5_win_rate": "50%"
             },
-            "consensus_spread": "Spread TBD",
-            "implied_total": "N/A",
+            "consensus_spread": "UTAH -2.5",
+            "implied_total": "233.5",
             "model_edge": "Active Edge Scan",
             "home_starters": [
                 {
@@ -732,7 +732,7 @@
             "time": "Sun, December 27th at 7:00 PM EST",
             "home": "Detroit Pistons",
             "away": "Portland Trail Blazers",
-            "home_record": "17-13",
+            "home_record": "18-13",
             "away_record": "17-14",
             "home_metrics": {
                 "l5_ppg": 108.5,
@@ -746,8 +746,8 @@
                 "l5_diff": -1.5,
                 "l5_win_rate": "50%"
             },
-            "consensus_spread": "Spread TBD",
-            "implied_total": "N/A",
+            "consensus_spread": "DET -3.5",
+            "implied_total": "217.5",
             "model_edge": "Active Edge Scan",
             "home_starters": [
                 {
@@ -867,8 +867,8 @@
                 "l5_diff": -1.5,
                 "l5_win_rate": "50%"
             },
-            "consensus_spread": "Spread TBD",
-            "implied_total": "N/A",
+            "consensus_spread": "SA -5.5",
+            "implied_total": "219.5",
             "model_edge": "Active Edge Scan",
             "home_starters": [
                 {
@@ -975,7 +975,7 @@
             "home": "Denver Nuggets",
             "away": "Indiana Pacers",
             "home_record": "17-12",
-            "away_record": "13-17",
+            "away_record": "14-17",
             "home_metrics": {
                 "l5_ppg": 108.5,
                 "l5_opp_ppg": 110.0,
@@ -988,8 +988,8 @@
                 "l5_diff": -1.5,
                 "l5_win_rate": "50%"
             },
-            "consensus_spread": "Spread TBD",
-            "implied_total": "N/A",
+            "consensus_spread": "DEN -9.5",
+            "implied_total": "232.5",
             "model_edge": "Active Edge Scan",
             "home_starters": [
                 {
@@ -1109,8 +1109,8 @@
                 "l5_diff": -1.5,
                 "l5_win_rate": "50%"
             },
-            "consensus_spread": "Spread TBD",
-            "implied_total": "N/A",
+            "consensus_spread": "MIN -1.5",
+            "implied_total": "226.5",
             "model_edge": "Active Edge Scan",
             "home_starters": [
                 {
@@ -1216,7 +1216,7 @@
             "time": "Sun, December 27th at 9:00 PM EST",
             "home": "LA Clippers",
             "away": "Philadelphia 76ers",
-            "home_record": "6-23",
+            "home_record": "6-24",
             "away_record": "20-11",
             "home_metrics": {
                 "l5_ppg": 108.5,
@@ -1230,8 +1230,8 @@
                 "l5_diff": 3.8,
                 "l5_win_rate": "50%"
             },
-            "consensus_spread": "Spread TBD",
-            "implied_total": "N/A",
+            "consensus_spread": "PHI -8.5",
+            "implied_total": "221.5",
             "model_edge": "Active Edge Scan",
             "home_starters": [
                 {
@@ -1338,7 +1338,7 @@
             "home": "Los Angeles Lakers",
             "away": "Memphis Grizzlies",
             "home_record": "23-8",
-            "away_record": "21-11",
+            "away_record": "22-11",
             "home_metrics": {
                 "l5_ppg": 108.5,
                 "l5_opp_ppg": 110.0,
@@ -1351,8 +1351,8 @@
                 "l5_diff": -1.5,
                 "l5_win_rate": "50%"
             },
-            "consensus_spread": "Spread TBD",
-            "implied_total": "N/A",
+            "consensus_spread": "LAL -2.5",
+            "implied_total": "221.5",
             "model_edge": "Active Edge Scan",
             "home_starters": [
                 {
