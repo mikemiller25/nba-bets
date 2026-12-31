@@ -1,5 +1,5 @@
 {
-    "last_updated": "2026-12-31 00:55:55 UTC",
+    "last_updated": "2026-12-31 07:47:59 UTC",
     "slate": [
         {
             "id": "401910226",
@@ -20,8 +20,8 @@
                 "l5_diff": -1.5,
                 "l5_win_rate": "50%"
             },
-            "consensus_spread": "SA -9.5",
-            "implied_total": "209.5",
+            "consensus_spread": "SA -8.5",
+            "implied_total": "205.5",
             "model_edge": "Active Edge Scan",
             "home_starters": [
                 {
@@ -141,8 +141,8 @@
                 "l5_diff": -1.5,
                 "l5_win_rate": "50%"
             },
-            "consensus_spread": "ATL -9.5",
-            "implied_total": "228.5",
+            "consensus_spread": "ATL -10.5",
+            "implied_total": "229.5",
             "model_edge": "Active Edge Scan",
             "home_starters": [
                 {
@@ -384,7 +384,7 @@
                 "l5_win_rate": "50%"
             },
             "consensus_spread": "IND -2.5",
-            "implied_total": "219.5",
+            "implied_total": "217.5",
             "model_edge": "Active Edge Scan",
             "home_starters": [
                 {
@@ -504,8 +504,8 @@
                 "l5_diff": -1.5,
                 "l5_win_rate": "50%"
             },
-            "consensus_spread": "DEN -1.5",
-            "implied_total": "229.5",
+            "consensus_spread": "DEN -2.5",
+            "implied_total": "231.5",
             "model_edge": "Active Edge Scan",
             "home_starters": [
                 {
@@ -625,8 +625,8 @@
                 "l5_diff": -1.5,
                 "l5_win_rate": "50%"
             },
-            "consensus_spread": "Spread TBD",
-            "implied_total": "N/A",
+            "consensus_spread": "BKN -4.5",
+            "implied_total": "225.5",
             "model_edge": "Active Edge Scan",
             "home_starters": [
                 {
@@ -732,7 +732,7 @@
             "time": "Thu, December 31st at 8:00 PM EST",
             "home": "New Orleans Pelicans",
             "away": "Los Angeles Lakers",
-            "home_record": "8-26",
+            "home_record": "8-27",
             "away_record": "25-8",
             "home_metrics": {
                 "l5_ppg": 108.5,
@@ -746,8 +746,8 @@
                 "l5_diff": -1.5,
                 "l5_win_rate": "50%"
             },
-            "consensus_spread": "Spread TBD",
-            "implied_total": "N/A",
+            "consensus_spread": "LAL -12.5",
+            "implied_total": "226.5",
             "model_edge": "Active Edge Scan",
             "home_starters": [
                 {
@@ -867,8 +867,8 @@
                 "l5_diff": 0.3,
                 "l5_win_rate": "50%"
             },
-            "consensus_spread": "OKC -1.5",
-            "implied_total": "230.5",
+            "consensus_spread": "OKC -2.5",
+            "implied_total": "229.5",
             "model_edge": "Active Edge Scan",
             "home_starters": [
                 {
@@ -974,8 +974,8 @@
             "time": "Thu, December 31st at 9:00 PM EST",
             "home": "Phoenix Suns",
             "away": "New York Knicks",
-            "home_record": "16-16",
-            "away_record": "16-16",
+            "home_record": "17-16",
+            "away_record": "17-16",
             "home_metrics": {
                 "l5_ppg": 108.5,
                 "l5_opp_ppg": 110.0,
@@ -988,8 +988,8 @@
                 "l5_diff": 9.3,
                 "l5_win_rate": "50%"
             },
-            "consensus_spread": "Spread TBD",
-            "implied_total": "N/A",
+            "consensus_spread": "NY -2.5",
+            "implied_total": "213.5",
             "model_edge": "Active Edge Scan",
             "home_starters": [
                 {
