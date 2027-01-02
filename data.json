@@ -1,5 +1,5 @@
 {
-    "last_updated": "2027-01-02 01:51:37 UTC",
+    "last_updated": "2027-01-02 08:54:06 UTC",
     "slate": [
         {
             "id": "401910241",
@@ -20,8 +20,8 @@
                 "l5_diff": -1.5,
                 "l5_win_rate": "50%"
             },
-            "consensus_spread": "CLE -2.5",
-            "implied_total": "219.5",
+            "consensus_spread": "CLE -3.5",
+            "implied_total": "217.5",
             "model_edge": "Active Edge Scan",
             "home_starters": [
                 {
@@ -142,7 +142,7 @@
                 "l5_win_rate": "50%"
             },
             "consensus_spread": "DEN -4.5",
-            "implied_total": "222.5",
+            "implied_total": "225.5",
             "model_edge": "Active Edge Scan",
             "home_starters": [
                 {
@@ -262,7 +262,7 @@
                 "l5_diff": -1.5,
                 "l5_win_rate": "50%"
             },
-            "consensus_spread": "MIN -2.5",
+            "consensus_spread": "MIN -3.5",
             "implied_total": "226.5",
             "model_edge": "Active Edge Scan",
             "home_starters": [
@@ -383,8 +383,8 @@
                 "l5_diff": 0.3,
                 "l5_win_rate": "50%"
             },
-            "consensus_spread": "MIA -5.5",
-            "implied_total": "231.5",
+            "consensus_spread": "MIA -6.5",
+            "implied_total": "230.5",
             "model_edge": "Active Edge Scan",
             "home_starters": [
                 {
@@ -491,7 +491,7 @@
             "home": "Atlanta Hawks",
             "away": "Dallas Mavericks",
             "home_record": "20-13",
-            "away_record": "20-11",
+            "away_record": "21-11",
             "home_metrics": {
                 "l5_ppg": 108.5,
                 "l5_opp_ppg": 110.0,
@@ -504,8 +504,8 @@
                 "l5_diff": -1.5,
                 "l5_win_rate": "50%"
             },
-            "consensus_spread": "Spread TBD",
-            "implied_total": "N/A",
+            "consensus_spread": "ATL -6.5",
+            "implied_total": "224.5",
             "model_edge": "Active Edge Scan",
             "home_starters": [
                 {
@@ -625,8 +625,8 @@
                 "l5_diff": -1.5,
                 "l5_win_rate": "50%"
             },
-            "consensus_spread": "LAL -6.5",
-            "implied_total": "232.5",
+            "consensus_spread": "LAL -7.5",
+            "implied_total": "233.5",
             "model_edge": "Active Edge Scan",
             "home_starters": [
                 {
@@ -733,7 +733,7 @@
             "home": "Oklahoma City Thunder",
             "away": "Utah Jazz",
             "home_record": "20-14",
-            "away_record": "9-25",
+            "away_record": "9-26",
             "home_metrics": {
                 "l5_ppg": 108.5,
                 "l5_opp_ppg": 110.0,
@@ -746,8 +746,8 @@
                 "l5_diff": -1.5,
                 "l5_win_rate": "50%"
             },
-            "consensus_spread": "Spread TBD",
-            "implied_total": "N/A",
+            "consensus_spread": "OKC -11.5",
+            "implied_total": "230.5",
             "model_edge": "Active Edge Scan",
             "home_starters": [
                 {
@@ -867,7 +867,7 @@
                 "l5_diff": -1.5,
                 "l5_win_rate": "50%"
             },
-            "consensus_spread": "GS -9.5",
+            "consensus_spread": "GS -8.5",
             "implied_total": "225.5",
             "model_edge": "Active Edge Scan",
             "home_starters": [
@@ -988,8 +988,8 @@
                 "l5_diff": -1.5,
                 "l5_win_rate": "50%"
             },
-            "consensus_spread": "PHX -12.5",
-            "implied_total": "224.5",
+            "consensus_spread": "PHX -13.5",
+            "implied_total": "225.5",
             "model_edge": "Active Edge Scan",
             "home_starters": [
                 {
@@ -1096,7 +1096,7 @@
             "home": "Portland Trail Blazers",
             "away": "Boston Celtics",
             "home_record": "18-15",
-            "away_record": "25-8",
+            "away_record": "26-8",
             "home_metrics": {
                 "l5_ppg": 108.5,
                 "l5_opp_ppg": 110.0,
@@ -1109,8 +1109,8 @@
                 "l5_diff": 13.2,
                 "l5_win_rate": "50%"
             },
-            "consensus_spread": "Spread TBD",
-            "implied_total": "N/A",
+            "consensus_spread": "BOS -1.5",
+            "implied_total": "221.5",
             "model_edge": "Active Edge Scan",
             "home_starters": [
                 {
